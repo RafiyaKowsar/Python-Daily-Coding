@@ -2,7 +2,7 @@
 Test Case 1: Input: 12345
 Test Case 2: Input: 9080'''
 
-num = int(input())
+num = int(input("enter the number"))
 rev = 0
 while num>0:
     digit = num % 10
@@ -11,7 +11,3 @@ while num>0:
 
 print("Reverse number is:",rev)
 
-# 2. Check Palindrome Number
-# Write a Python program to check whether a given number is a palindrome.
-# Test Case 1: Input: 121
-# Test Case 2: Input: 1234
